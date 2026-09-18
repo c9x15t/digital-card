@@ -1,0 +1,9 @@
+{
+  "name": "Joseph Griffin — Digital Card",
+  "short_name": "My Card",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07101c",
+  "theme_color": "#0b1020",
+  "icons": []
+}
