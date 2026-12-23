@@ -1,6 +1,6 @@
 // Edit this file first. Leave a URL/email blank to hide that button.
 const CARD = {
-  name: "Joseph Griffin",
+  name: "Joseph Griffin, CISSP",
   company: "Microsoft",
   title: "Sr. Security Solutions Engineer",
   initials: "JG",
